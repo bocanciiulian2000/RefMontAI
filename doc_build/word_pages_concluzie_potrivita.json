@@ -1,0 +1,272 @@
+[
+  {
+    "style": "Heading 1",
+    "text": "Abrevieri",
+    "page": 3
+  },
+  {
+    "style": "Heading 1",
+    "text": "Lista figurilor si tabelelor",
+    "page": 4
+  },
+  {
+    "style": "Heading 1",
+    "text": "Introducere",
+    "page": 5
+  },
+  {
+    "style": "Heading 1",
+    "text": "Capitolul 1 - TEHNOLOGIILE UTILIZATE",
+    "page": 6
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.1 HTML si JSX in Next.js",
+    "page": 6
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 1 Structura proiectului in Visual Studio Code",
+    "page": 6
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.1.1 Elementele de baza si structurarea continutului",
+    "page": 6
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.1.2 Formulare si validarea datelor",
+    "page": 7
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.2 CSS si Tailwind CSS",
+    "page": 7
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 2 Configurarea proiectului in package.json",
+    "page": 7
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 3 Tema vizuala definita in app/globals.css",
+    "page": 8
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.2.1 Design system si variabile CSS",
+    "page": 8
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.2.2 Layout-uri responsive cu Flexbox si Grid",
+    "page": 8
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.2.3 Componente UI cu shadcn/ui si Radix UI",
+    "page": 8
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.3 TypeScript, React si Next.js",
+    "page": 9
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.3.1 App Router, pagini si API routes",
+    "page": 9
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.3.2 Componente client si server",
+    "page": 9
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.4 JSON si API-uri",
+    "page": 9
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.4.1 Rolul JSON in comunicarea client-server",
+    "page": 10
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.4.2 Validarea datelor cu Zod",
+    "page": 10
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.5 Baza de date SQLite",
+    "page": 10
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 4 Schema bazei de date SQLite",
+    "page": 10
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.5.1 Schema si tabelele principale",
+    "page": 11
+  },
+  {
+    "style": "Caption",
+    "text": "Tabel 1 Structura tabelelor SQLite",
+    "page": 11
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.5.2 Autentificare, sesiuni si rezervari",
+    "page": 11
+  },
+  {
+    "style": "Heading 2",
+    "text": "I.6 Inteligenta artificiala si servicii externe",
+    "page": 11
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 5 Ruta API pentru asistentul AI",
+    "page": 12
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.6.1 Vercel AI SDK si OpenAI",
+    "page": 12
+  },
+  {
+    "style": "Heading 3",
+    "text": "I.6.2 Open-Meteo si prognoza meteo",
+    "page": 12
+  },
+  {
+    "style": "Heading 1",
+    "text": "Capitolul 2 - PARTEA PRACTICA",
+    "page": 13
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.1 Pagina de acasa",
+    "page": 13
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 6 Pagina principala RefMontAI",
+    "page": 13
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 7 Sectiunea de cautare si filtrare",
+    "page": 14
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.2 Pagina Refugii",
+    "page": 14
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 8 Lista de refugii montane",
+    "page": 15
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 9 Cardul unui refugiu",
+    "page": 15
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.3 Pagina detalii refugiu si rezervare",
+    "page": 16
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 10 Pagina de detalii a refugiului",
+    "page": 16
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 11 Zona de rezervare si disponibilitate",
+    "page": 17
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.4 Autentificare si dashboard utilizator",
+    "page": 17
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 12 Formularul de autentificare",
+    "page": 18
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 13 Dashboard utilizator",
+    "page": 18
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 14 Pagina rezervarilor",
+    "page": 19
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.5 Asistentul AI",
+    "page": 19
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 15 Interfata asistentului AI",
+    "page": 20
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 16 Recomandari generate de AI",
+    "page": 21
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.6 Devino gazda si administrare",
+    "page": 21
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 17 Formularul Devino gazda",
+    "page": 22
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 18 Dashboard admin",
+    "page": 22
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 19 Review cerere gazda",
+    "page": 23
+  },
+  {
+    "style": "Caption",
+    "text": "Figura 20 Notificari utilizator",
+    "page": 23
+  },
+  {
+    "style": "Heading 2",
+    "text": "II.7 API si persistenta datelor",
+    "page": 24
+  },
+  {
+    "style": "Heading 1",
+    "text": "Concluzii",
+    "page": 26
+  },
+  {
+    "style": "Heading 1",
+    "text": "Bibliografie",
+    "page": 29
+  }
+]
