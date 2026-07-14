@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import type { ElementType } from 'react'
 import {
@@ -48,15 +47,6 @@ function formatCurrency(value: number) {
     currency: 'RON',
     maximumFractionDigits: 0,
   }).format(value)
-}
-
-function formatDateTime(value: string | null) {
-  if (!value) return 'Nerevizuit'
-
-  return new Intl.DateTimeFormat('ro-RO', {
-    dateStyle: 'medium',
-    timeStyle: 'short',
-  }).format(new Date(value))
 }
 
 export default async function AdminDashboardPage() {

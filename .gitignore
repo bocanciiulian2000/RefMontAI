@@ -1,9 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
 # Environment variables
+.env
 .env*.local
 
-# Common ignores
-node_modules
-.next/
+# Local runtime data
+data/
+public/uploads/
+
+# Generated documentation artifacts
+doc_build/
+tools/build_refmontai_doc.py
+tools/render_pdf_pages.mjs
+tools/screenshot_pdf_playwright.mjs
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs and OS files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 .DS_Store
-data/*.sqlite
-data/*.sqlite-*
+
+# Deployment
+.vercel/

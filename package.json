@@ -1,12 +1,34 @@
 {
-  "name": "my-project",
+  "name": "refmontai",
   "version": "0.1.0",
   "private": true,
+  "description": "AI-assisted mountain refuge discovery and trip-planning platform.",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/bocanciiulian2000/RefMontAI.git"
+  },
+  "homepage": "https://github.com/bocanciiulian2000/RefMontAI#readme",
+  "bugs": {
+    "url": "https://github.com/bocanciiulian2000/RefMontAI/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "sqlite",
+    "openai",
+    "ai",
+    "open-meteo",
+    "mountain-refuges",
+    "trip-planning"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.64",
@@ -71,6 +93,8 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.2.10",
     "postcss": "^8.5",
     "tailwindcss": "^4.2.0",
     "tw-animate-css": "1.3.3",

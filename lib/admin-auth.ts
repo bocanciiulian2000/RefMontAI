@@ -13,7 +13,7 @@ function getAdminEmails() {
 
 export function isAdminUser(user: PublicUser) {
   const adminEmails = getAdminEmails()
-  return adminEmails.length === 0 || adminEmails.includes(user.email.toLowerCase())
+  return adminEmails.includes(user.email.toLowerCase())
 }
 
 export async function requireAdminUser(next = '/dashboard/admin') {

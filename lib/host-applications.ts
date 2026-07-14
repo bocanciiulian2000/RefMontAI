@@ -2,7 +2,7 @@ import { randomUUID } from 'crypto'
 import { getDb, type DbHostApplication } from '@/lib/db'
 
 export const HOST_APPLICATION_CONFIRMATION =
-  'Vei fi contactat de unul dintre reprezentantii nostrii, pentru mai multe detalii.'
+  'Vei fi contactat de unul dintre reprezentanții noștri pentru mai multe detalii.'
 
 export type HostApplicationStatus = 'pending' | 'approved' | 'rejected' | 'needs_changes'
 
